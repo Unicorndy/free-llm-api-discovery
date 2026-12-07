@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:50:27.587Z",
+  "updated": "2026-12-07T13:17:57.174Z",
   "note": "Generated daily by scripts/discover.mjs. Provider policy fields were researched in Sept 2026; verify before relying on them.",
   "object": "list",
   "data": [
@@ -24,6 +24,12 @@
     {
       "id": "workers-ai/@cf/aisingapore/gemma-sea-lion-v4-27b-it",
       "name": "Cloudflare Workers AI: gemma-sea-lion-v4-27b-it",
+      "owned_by": "workers-ai",
+      "firstWorking": "2026-09-27T09:13:44.205Z"
+    },
+    {
+      "id": "workers-ai/@cf/qwen/qwen3.8-27b",
+      "name": "Cloudflare Workers AI: qwen3.8-27b",
       "owned_by": "workers-ai",
       "firstWorking": "2026-09-27T09:13:44.205Z"
     },
@@ -68,12 +74,6 @@
       "name": "Cloudflare Workers AI: glm-4.7-flash",
       "owned_by": "workers-ai",
       "firstWorking": "2026-09-27T09:13:44.205Z"
-    },
-    {
-      "id": "workers-ai/@cf/qwen/qwen3.8-27b",
-      "name": "Cloudflare Workers AI: qwen3.8-27b",
-      "owned_by": "workers-ai",
-      "firstWorking": "2026-09-27T09:13:44.205Z"
     }
   ],
   "providers": [
@@ -90,141 +90,141 @@
         {
           "id": "@cf/openai/gpt-oss-120b",
           "ok": true,
-          "latencyMs": 1140,
-          "checked": "2026-12-06T11:50:27.587Z",
+          "latencyMs": 899,
+          "checked": "2026-12-07T13:17:57.174Z",
           "firstWorking": "2026-09-27T09:13:44.205Z"
         },
         {
           "id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
           "ok": true,
-          "latencyMs": 402,
-          "checked": "2026-12-06T11:50:27.587Z",
+          "latencyMs": 315,
+          "checked": "2026-12-07T13:17:57.174Z",
           "firstWorking": "2026-09-27T09:13:44.205Z"
         },
         {
           "id": "@cf/qwen/qwen2.5-coder-32b-instruct",
           "ok": true,
-          "latencyMs": 341,
-          "checked": "2026-12-06T11:50:27.587Z",
+          "latencyMs": 313,
+          "checked": "2026-12-07T13:17:57.174Z",
           "firstWorking": "2026-09-27T09:13:44.205Z"
         },
         {
           "id": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
           "ok": true,
-          "latencyMs": 330,
-          "checked": "2026-12-06T11:50:27.587Z",
-          "firstWorking": "2026-09-27T09:13:44.205Z"
-        },
-        {
-          "id": "@cf/google/gemma-4-26b-a4b-it",
-          "ok": true,
-          "latencyMs": 1983,
-          "checked": "2026-12-06T11:50:27.587Z",
-          "firstWorking": "2026-09-27T09:13:44.205Z"
-        },
-        {
-          "id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
-          "ok": true,
-          "latencyMs": 617,
-          "checked": "2026-12-06T11:50:27.587Z",
-          "firstWorking": "2026-12-06T11:50:27.587Z"
-        },
-        {
-          "id": "@cf/openai/gpt-oss-20b",
-          "ok": true,
-          "latencyMs": 567,
-          "checked": "2026-12-06T11:50:27.587Z",
-          "firstWorking": "2026-09-27T09:13:44.205Z"
-        },
-        {
-          "id": "@cf/meta/llama-4-scout-17b-16e-instruct",
-          "ok": true,
-          "latencyMs": 424,
-          "checked": "2026-12-06T11:50:27.587Z",
-          "firstWorking": "2026-09-27T09:13:44.205Z"
-        },
-        {
-          "id": "@cf/daily-co/phonellm-mini-alpha-2",
-          "ok": true,
-          "latencyMs": 340,
-          "checked": "2026-12-06T11:50:27.587Z",
-          "firstWorking": "2026-10-16T08:08:48.903Z"
-        },
-        {
-          "id": "@cf/ibm-granite/granite-4.0-h-micro",
-          "ok": true,
-          "latencyMs": 971,
-          "checked": "2026-12-06T11:50:27.587Z",
-          "firstWorking": "2026-09-27T09:13:44.205Z"
-        },
-        {
-          "id": "@cf/zai-org/glm-4.7-flash",
-          "ok": true,
-          "latencyMs": 5659,
-          "checked": "2026-12-06T11:50:27.587Z",
+          "latencyMs": 307,
+          "checked": "2026-12-07T13:17:57.174Z",
           "firstWorking": "2026-09-27T09:13:44.205Z"
         },
         {
           "id": "@cf/qwen/qwen3.8-27b",
           "ok": true,
-          "latencyMs": 12517,
-          "checked": "2026-12-06T11:50:27.587Z",
+          "latencyMs": 1119,
+          "checked": "2026-12-07T13:17:57.174Z",
+          "firstWorking": "2026-09-27T09:13:44.205Z"
+        },
+        {
+          "id": "@cf/google/gemma-4-26b-a4b-it",
+          "ok": true,
+          "latencyMs": 3552,
+          "checked": "2026-12-07T13:17:57.174Z",
+          "firstWorking": "2026-09-27T09:13:44.205Z"
+        },
+        {
+          "id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+          "ok": true,
+          "latencyMs": 712,
+          "checked": "2026-12-07T13:17:57.174Z",
+          "firstWorking": "2026-12-06T11:50:27.587Z"
+        },
+        {
+          "id": "@cf/openai/gpt-oss-20b",
+          "ok": true,
+          "latencyMs": 635,
+          "checked": "2026-12-07T13:17:57.174Z",
+          "firstWorking": "2026-09-27T09:13:44.205Z"
+        },
+        {
+          "id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "ok": true,
+          "latencyMs": 751,
+          "checked": "2026-12-07T13:17:57.174Z",
+          "firstWorking": "2026-09-27T09:13:44.205Z"
+        },
+        {
+          "id": "@cf/daily-co/phonellm-mini-alpha-2",
+          "ok": true,
+          "latencyMs": 400,
+          "checked": "2026-12-07T13:17:57.174Z",
+          "firstWorking": "2026-10-16T08:08:48.903Z"
+        },
+        {
+          "id": "@cf/ibm-granite/granite-4.0-h-micro",
+          "ok": true,
+          "latencyMs": 831,
+          "checked": "2026-12-07T13:17:57.174Z",
+          "firstWorking": "2026-09-27T09:13:44.205Z"
+        },
+        {
+          "id": "@cf/zai-org/glm-4.7-flash",
+          "ok": true,
+          "latencyMs": 9923,
+          "checked": "2026-12-07T13:17:57.174Z",
           "firstWorking": "2026-09-27T09:13:44.205Z"
         },
         {
           "id": "@cf/utter-project/eurollm-9b-it",
           "ok": false,
           "latencyMs": null,
-          "checked": "2026-12-06T11:50:27.587Z",
+          "checked": "2026-12-07T13:17:57.174Z",
           "error": "Model failed: workers-ai: 4003: AI model does not have config"
         },
         {
           "id": "@cf/swiss-ai/apertus-v1.5-8b",
           "ok": false,
           "latencyMs": null,
-          "checked": "2026-12-06T11:50:27.587Z",
+          "checked": "2026-12-07T13:17:57.174Z",
           "error": "Model failed: workers-ai: 5018: This account is not allowed to access @cf/swiss-ai/apertus-v1.5-8b."
         },
         {
           "id": "@cf/cloudflare/clairic",
           "ok": false,
           "latencyMs": null,
-          "checked": "2026-12-06T11:50:27.587Z",
+          "checked": "2026-12-07T13:17:57.174Z",
           "error": "Model failed: workers-ai: 5006: Error: required properties at '/' are 'model,fields'"
         },
         {
           "id": "@cf/cloudflare/clairic-flash",
           "ok": false,
           "latencyMs": null,
-          "checked": "2026-12-06T11:50:27.587Z",
+          "checked": "2026-12-07T13:17:57.174Z",
           "error": "Model failed: workers-ai: 5006: Error: required properties at '/' are 'model,fields'"
         },
         {
           "id": "@cf/cloudflare/clef",
           "ok": false,
           "latencyMs": null,
-          "checked": "2026-12-06T11:50:27.587Z",
+          "checked": "2026-12-07T13:17:57.174Z",
           "error": "Model failed: workers-ai: 5006: Error: required properties at '/' are 'model,state,questions'"
         },
         {
           "id": "@cf/cloudflare/clef-flash",
           "ok": false,
           "latencyMs": null,
-          "checked": "2026-12-06T11:50:27.587Z",
+          "checked": "2026-12-07T13:17:57.174Z",
           "error": "Model failed: workers-ai: 5006: Error: required properties at '/' are 'model,state,questions'"
         },
         {
           "id": "@cf/cloudflare/clef-omni",
           "ok": false,
           "latencyMs": null,
-          "checked": "2026-12-06T11:50:27.587Z",
+          "checked": "2026-12-07T13:17:57.174Z",
           "error": "Model failed: workers-ai: 5006: Error: required properties at '/' are 'model,state,questions'"
         },
         {
           "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
           "ok": false,
           "latencyMs": null,
-          "checked": "2026-12-06T11:50:27.587Z",
+          "checked": "2026-12-07T13:17:57.174Z",
           "firstWorking": "2026-11-02T10:59:49.642Z",
           "error": "Model failed: workers-ai: 5035: Model @cf/deepseek-ai/deepseek-v4.1-flash-1017 is not available on the Workers Free plan. Upgrade to access this model: https://dash.cloudflare.com/?to=/:account/worker"
         },
@@ -232,14 +232,14 @@
           "id": "@cf/thinkingmachines/inkling-2-small",
           "ok": false,
           "latencyMs": null,
-          "checked": "2026-12-06T11:50:27.587Z",
+          "checked": "2026-12-07T13:17:57.174Z",
           "error": "Model failed: workers-ai: 5035: Model @cf/thinkingmachines/inkling-2-small is not available on the Workers Free plan. Upgrade to access this model: https://dash.cloudflare.com/?to=/:account/workers/pl"
         },
         {
           "id": "@cf/zai-org/glm-5.3",
           "ok": false,
           "latencyMs": null,
-          "checked": "2026-12-06T11:50:27.587Z",
+          "checked": "2026-12-07T13:17:57.174Z",
           "error": "Model failed: workers-ai: 5035: Model @cf/zai-org/glm-5.3 is not available on the Workers Free plan. Upgrade to access this model: https://dash.cloudflare.com/?to=/:account/workers/plans"
         }
       ]
@@ -306,13 +306,6 @@
           "latencyMs": null,
           "checked": null,
           "context": 262144
-        },
-        {
-          "id": "baidu/ernie-5.5-flash-preview:free",
-          "ok": null,
-          "latencyMs": null,
-          "checked": null,
-          "context": 1024000
         },
         {
           "id": "google/lyria-3-clip-preview",
@@ -403,8 +396,8 @@
         {
           "id": "openai-fast",
           "ok": true,
-          "latencyMs": 175,
-          "checked": "2026-12-06T11:50:27.587Z",
+          "latencyMs": 231,
+          "checked": "2026-12-07T13:17:57.174Z",
           "firstWorking": "2026-09-27T09:13:44.205Z"
         }
       ]
